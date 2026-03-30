@@ -3,14 +3,14 @@ import { Footer } from "@/components/Footer";
 import { buildWhatsappUrl } from "@/lib/whatsapp";
 
 export const metadata = {
-  title: "Nasıl Güvenebilirim? | Sevil İletişim",
+  title: "Nasil Guvenebilirim? | LEVENT GSM",
   description:
-    "Sevil İletişim olarak yüzlerce teslimat, şeffaf süreç, dijital senet ve sosyal kanıtlarla güveninizi nasıl sağladığımızı detaylıca anlatıyoruz.",
+    "LEVENT GSM olarak yuzlerce teslimat, seffaf surec, dijital senet ve sosyal kanitlarla guveninizi nasil sagladigimizi anlatiyoruz.",
 };
 
 export default function NasilGuvenebilirimPage() {
   const whatsappUrl = buildWhatsappUrl(
-    "Merhaba, Sevil İletişim üzerinden yapacağım telefon alışverişi ile ilgili güven süreciniz hakkında detaylı bilgi almak istiyorum."
+    "Merhaba, LEVENT GSM uzerinden yapacagim alisverisle ilgili guven sureciniz hakkinda detayli bilgi almak istiyorum."
   );
 
   return (

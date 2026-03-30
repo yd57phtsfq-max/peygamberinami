@@ -1,18 +1,19 @@
 export function Footer() {
   return (
-    <footer className="mt-10 border-t border-white/5">
-      <div className="container py-6 text-xs text-neutral-400 space-y-2">
+    <footer className="mt-10 border-t border-cyan-200/10 bg-[#060913]">
+      <div className="container space-y-2 py-6 text-xs text-slate-400">
         <div>
-          İletişim: WhatsApp üzerinden 7/24 sorularınızı iletebilirsiniz.
+          Iletisim: WhatsApp uzerinden sorularinizi hizli sekilde
+          iletebilirsiniz.
         </div>
         <div className="flex flex-wrap items-center justify-between gap-2">
-          <span>© {new Date().getFullYear()} 18 Ay iPhone. Tüm hakları saklıdır.</span>
+          <span>© {new Date().getFullYear()} LEVENT GSM. Tum haklari saklidir.</span>
           <div className="flex gap-4">
-            <span className="underline underline-offset-2 decoration-neutral-600">
-              KVKK Aydınlatma Metni (yakında)
+            <span className="underline decoration-slate-600 underline-offset-2">
+              KVKK Aydinlatma Metni (yakinda)
             </span>
-            <span className="underline underline-offset-2 decoration-neutral-600">
-              Mesafeli Satış Sözleşmesi (yakında)
+            <span className="underline decoration-slate-600 underline-offset-2">
+              Mesafeli Satis Sozlesmesi (yakinda)
             </span>
           </div>
         </div>

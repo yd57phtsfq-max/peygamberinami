@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "18 Ay iPhone | Vade Farksız iPhone Satış",
+  title: "LEVENT GSM | Premium Telefon Satisi",
   description:
-    "18 aya kadar vade farksız iPhone satışları. WhatsApp üzerinden anında teklif al.",
+    "LEVENT GSM ile premium telefonlarda seffaf satis sureci, hizli destek ve guvenilir teslimat.",
 };
 
 export default function RootLayout({
